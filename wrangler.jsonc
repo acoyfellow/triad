@@ -1,0 +1,13 @@
+{
+  "name": "customer0-triad",
+  "account_id": "29db7c74093386544fed8046ef083a4b",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-06-16",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "triad.customer0.dev", "custom_domain": true }
+  ],
+  "vars": {
+    "SPORE_ORIGIN": "https://spore.customer0.dev"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "@acoyfellow/triad",
+  "version": "0.2.0",
+  "description": "3-stage autonomous PR gate on Cloudflare: Sundog INT8 Warden -> Spore Linux 7.3.4 DO -> Scout differential fuzzer & shrinker.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/gate.ts"
+  },
+  "bin": {
+    "triad": "./bin/triad.ts"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions/pi/index.ts"
+    ],
+    "skills": [
+      "./skills/triad"
+    ]
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20260616.0",
+    "typescript": "^5.9.0"
+  }
+}
